@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Salons — Vela Salon</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c4319e7ae6367b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C7C5D0',
+        'on-primary': '#3F4048',
+        'primary-container': '#46464F',
+        'on-primary-container': '#D0CFDA',
+        'secondary': '#9F9DA1',
+        'on-secondary': '#202023',
+        'secondary-container': '#3B3B3F',
+        'on-secondary-container': '#C1BEC3',
+        'tertiary': '#E4EBFF',
+        'on-tertiary': '#4B576F',
+        'tertiary-container': '#D1DDFA',
+        'on-tertiary-container': '#434F66',
+        'error': '#EC7C8A',
+        'on-error': '#490013',
+        'error-container': '#7F2737',
+        'on-error-container': '#FF97A3',
+        'background': '#0E0E0F',
+        'on-background': '#E8E4E8',
+        'surface': '#0E0E0F',
+        'surface-dim': '#0E0E0F',
+        'surface-bright': '#2C2C2F',
+        'surface-container-lowest': '#080809',
+        'surface-container-low': '#131314',
+        'surface-container': '#1A191B',
+        'surface-container-high': '#201F21',
+        'surface-container-highest': '#262528',
+        'on-surface': '#E8E4E8',
+        'surface-variant': '#262528',
+        'on-surface-variant': '#ACAAAD',
+        'outline': '#767578',
+        'outline-variant': '#2E2D30',
+        'inverse-surface': '#FCF8F9',
+        'inverse-on-surface': '#565556',
+        'inverse-primary': '#5E5E67',
+        'success': '#4AE176',
+        'on-success': '#003915',
+        'success-container': '#005321',
+        'on-success-container': '#6BFF8F',
+        'warning': '#FFB95F',
+        'on-warning': '#472A00',
+        'warning-container': '#653E00',
+        'on-warning-container': '#FFDDB8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Top Navigation Shell -->
+    <header class="w-full border-b border-outline-variant bg-surface">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-xl">
+          <a href="#discover" class="flex items-center gap-gutter-sm">
+            <div class="w-7 h-7 rounded bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_cut</span>
+            </div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tracking-tight">Vela Salon</span>
+          </a>
+          <nav aria-label="Customer navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <a href="#discover" class="font-label text-label-lg text-on-surface">Explore</a>
+            <a href="#appointments" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Appointments</a>
+            <a href="#saved" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Saved</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../owner-admin-dashboard/OwnerAdminDashboard.html" class="px-3 py-1.5 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-highest transition-colors duration-state-change">Owner portal</a>
+          <a href="../user-auth/UserAuth.html" class="px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">Sign in</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Minimalist Hero & Search -->
+      <section class="flex flex-col gap-gutter-lg pb-gutter-lg border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-on-surface text-balance">
+            Curated salons, transparent pricing.
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Browse verified hair, spa, and grooming studios near you. Inspect full service menus and book in seconds.
+          </p>
+        </div>
+
+        <!-- Search + Category Filter Row -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="relative flex items-center w-full md:w-96">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" id="salonSearchInput" placeholder="Search salons, services, or neighborhoods..." aria-label="Search salons" class="w-full pl-9 pr-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Salon categories">
+            <button type="button" data-cat="all" class="cat-pill px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-lg">All studios</button>
+            <button type="button" data-cat="Hair" class="cat-pill px-3.5 py-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-lg">Hair</button>
+            <button type="button" data-cat="Spa" class="cat-pill px-3.5 py-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-lg">Spa</button>
+            <button type="button" data-cat="Grooming" class="cat-pill px-3.5 py-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-lg">Grooming</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Available Salons Card Grid -->
+      <section aria-label="Available salons" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Available studios</h2>
+          <span id="salonCountLabel" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">4 studios open today</span>
+        </div>
+
+        <div id="salonsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Card 1: Atelier Noir -->
+          <a href="../salon-detail/SalonDetail.html" data-category="Hair" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="salon-card h-full bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col hover:bg-surface-container hover:border-outline transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPZW_F3ipS0O0R2rQQIg04eHEzySEaTLGgsqexlQorQAP5KJItBuPiZOqnJLDrXA_n-HAv8uHHXj9cAYJyosK3-OI3-3Lq7hU4hpk3RHAAEthNCJ69J0BdNBwTg-dmlZv6tr4ElsmWYalNtYKACd8PBwKZLKoWQ21a4abOAJmnqw8JoQTj-SyARYKZUqMJhgkqU8l4AxDq0loP2lUUZkmqLi3yCx9Kuv2jghlt6P33GaFUhUTL9ewidGRr2oitXM_UIMH0pzQ" alt="Atelier Noir minimalist hair salon interior" class="w-full h-52 object-cover" data-stitch-original-src="82768500579eaa7a===../../images/salon_atelier_noir.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Atelier Noir</h3>
+                  <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    4.9 (184)
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">SoHo · Precision cuts, balayage, and botanical scalp rituals.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">From $55</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Next slot: Today 2:30 PM</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 2: Kuro Head Spa -->
+          <a href="../salon-detail/SalonDetail.html" data-category="Spa" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="salon-card h-full bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col hover:bg-surface-container hover:border-outline transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIFakIkiq5M13fOSEMyOP-1AqMfm0rKOomG6Vj1aiGowhEYTQDMb_BA0Y0LoAOri47Fww4cD4TnaPZwAwgFzG-ZAieHuusj54GAKvkNOSW83_sfDokWGKcUtPtPGnLdrnPWmwlm-liZEiO5Wghul-cvqwvYjfoFJTNTlCl8Zrg9WjWGyq790fKQcQljfmkMg51CrClCGDNfxZCJwx8wm9aiVZrxI2J-nc-gnW6oLFJOx_jxU1FTt8Dc-RBgJ4yvac5rwg" alt="Kuro Head Spa serene dark stone treatment room" class="w-full h-52 object-cover" data-stitch-original-src="e92c64c5a6eef60d===../../images/salon_kuro_spa.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Kuro Head Spa</h3>
+                  <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    4.8 (129)
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tribeca · Japanese scalp therapy, steam facials, and barrier repair.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">From $95</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Next slot: Today 4:15 PM</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 3: Monolith Grooming -->
+          <a href="../salon-detail/SalonDetail.html" data-category="Grooming" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="salon-card h-full bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col hover:bg-surface-container hover:border-outline transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQmSg3FG_f7KpCMeQAfNUiscwl-JTBdkmvypM2gnKbKX5S12smU47VTgW3kKcDHWOO4jfXXlPCxK6xGapt4RDJgBPBUz8QHh3fN8SxxQ373BMXVXrHAOVpvQlqW81p0FzjVND9uXqaGkbYX61pk5wpcCUkBIf9mKZJJj4R-Hgl9Ijlb7Iu7O_pW5w-mn9LAJV6dscuzfXxDRffovA5LRx4LTeZMN4hdvnUENzeGtgwCiRka8BwgwQLt2wY9vFXPKbFs_Bsr1lbZUJp" alt="Monolith Grooming minimalist barbershop chairs" class="w-full h-52 object-cover" data-stitch-original-src="a8f8afd48d1c9ed5===../../images/salon_monolith_barber.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Monolith Grooming</h3>
+                  <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    4.9 (246)
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Chelsea · Executive tapers, straight-razor shaves, and beard sculpting.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">From $45</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-success">Next slot: Today 5:00 PM</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Card 4: Solis Studio -->
+          <a href="../salon-detail/SalonDetail.html" data-category="Hair" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="salon-card h-full bg-surface-container-low border border-outline-variant rounded-md overflow-hidden flex flex-col hover:bg-surface-container hover:border-outline transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDuLfVBTHSlOpeJhe2WuK1f4jUjlMmjuk_hbBrN-s1cxxHQF9ZGU8K1Rp52sGJLNO1odsfPHc76zfsp0Ut0h7t9hVsFFcKQOjXri5OUKhNCc6dK2oTsJxQx8mGeM-o1Ix9YgssH3dJm9AsKMRyIsmTzt85SjbDlAY67hS3MC32GVfuB3YJWegf5_houHCovObcyPvjGKQpRdWWxY_ywQvui2VcDNHIvZvquAc31_XBBRadTopU80P-_Qq5kmhx9SdjXVnTd8F6" alt="Solis Studio architectural styling mirrors" class="w-full h-52 object-cover" data-stitch-original-src="197346b570891d10===../../images/salon_solis_studio.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Solis Studio</h3>
+                  <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">
+                    <span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    4.7 (98)
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">NoHo · Editorial blowouts, keratin smoothing, and gloss treatments.</p>
+              </div>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">From $75</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Next slot: Tomorrow 10:00 AM</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('salonSearchInput');
+      const cards = document.querySelectorAll('.salon-card');
+      const countLabel = document.getElementById('salonCountLabel');
+      let activeCat = 'all';
+
+      function filterSalons() {
+        const q = searchInput.value.trim().toLowerCase();
+        let visible = 0;
+        cards.forEach(function (card) {
+          const catMatch = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
+          const textMatch = !q || card.textContent.toLowerCase().includes(q);
+          if (catMatch && textMatch) {
+            card.style.display = '';
+            visible++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+        countLabel.textContent = visible + (visible === 1 ? ' studio open today' : ' studios open today');
+      }
+
+      searchInput.addEventListener('input', filterSalons);
+
+      document.querySelectorAll('.cat-pill').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-cat');
+          document.querySelectorAll('.cat-pill').forEach(function (b) {
+            b.className = 'cat-pill px-3.5 py-2 rounded bg-surface-container-low text-on-surface-variant border border-outline-variant hover:text-on-surface font-label text-label-lg';
+          });
+          btn.className = 'cat-pill px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-lg';
+          filterSalons();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

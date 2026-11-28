@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookings &amp; Refunds — Vela Salon</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c4319e7ae6367b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C7C5D0',
+        'on-primary': '#3F4048',
+        'primary-container': '#46464F',
+        'on-primary-container': '#D0CFDA',
+        'secondary': '#9F9DA1',
+        'on-secondary': '#202023',
+        'secondary-container': '#3B3B3F',
+        'on-secondary-container': '#C1BEC3',
+        'tertiary': '#E4EBFF',
+        'on-tertiary': '#4B576F',
+        'tertiary-container': '#D1DDFA',
+        'on-tertiary-container': '#434F66',
+        'error': '#EC7C8A',
+        'on-error': '#490013',
+        'error-container': '#7F2737',
+        'on-error-container': '#FF97A3',
+        'background': '#0E0E0F',
+        'on-background': '#E8E4E8',
+        'surface': '#0E0E0F',
+        'surface-dim': '#0E0E0F',
+        'surface-bright': '#2C2C2F',
+        'surface-container-lowest': '#080809',
+        'surface-container-low': '#131314',
+        'surface-container': '#1A191B',
+        'surface-container-high': '#201F21',
+        'surface-container-highest': '#262528',
+        'on-surface': '#E8E4E8',
+        'surface-variant': '#262528',
+        'on-surface-variant': '#ACAAAD',
+        'outline': '#767578',
+        'outline-variant': '#2E2D30',
+        'inverse-surface': '#FCF8F9',
+        'inverse-on-surface': '#565556',
+        'inverse-primary': '#5E5E67',
+        'success': '#4AE176',
+        'on-success': '#003915',
+        'success-container': '#005321',
+        'on-success-container': '#6BFF8F',
+        'warning': '#FFB95F',
+        'on-warning': '#472A00',
+        'warning-container': '#653E00',
+        'on-warning-container': '#FFDDB8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex bg-surface">
+
+    <!-- Persistent Left Sidebar (Shell parity with OwnerAdminDashboard) -->
+    <aside class="w-60 shrink-0 min-h-screen bg-surface-container-low border-r border-outline-variant flex flex-col justify-between p-gutter-md">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-between px-2 pt-1">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-7 h-7 rounded bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_cut</span>
+            </div>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tracking-tight">Vela Salon</span>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">dock_to_right</span>
+        </div>
+
+        <!-- Sidebar Search -->
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[16px] text-on-surface-variant absolute left-2.5 pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" id="sidebarSearch" placeholder="Search..." aria-label="Search salon operations" class="w-full pl-8 pr-10 py-1.5 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant absolute right-2.5 pointer-events-none">⌘K</span>
+        </div>
+
+        <!-- Navigation Groups -->
+        <nav aria-label="Salon owner navigation" class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="px-2.5 pb-1 font-label text-label-sm text-on-surface-variant">Operations</span>
+            <a href="../owner-admin-dashboard/OwnerAdminDashboard.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+              <span data-design-text-token="label-lg">Dashboard</span>
+            </a>
+            <a href="../services-management/ServicesManagement.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">spa</span>
+              <span data-design-text-token="label-lg">Services &amp; Pricing</span>
+            </a>
+            <a href="#bookings" class="flex items-center gap-2.5 px-2.5 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg">Bookings</span>
+            </a>
+            <a href="#refunds" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">currency_exchange</span>
+              <span data-design-text-token="label-lg">Refunds</span>
+            </a>
+            <a href="#earnings" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+              <span data-design-text-token="label-lg">Earnings</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-sm" class="px-2.5 pb-1 font-label text-label-sm text-on-surface-variant">Studio</span>
+            <a href="#profile" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+              <span data-design-text-token="label-lg">Salon Profile</span>
+            </a>
+            <a href="#settings" class="flex items-center gap-2.5 px-2.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+              <span data-design-text-token="label-lg">Settings</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Bottom Owner Studio Card -->
+      <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+        <div class="p-2.5 rounded bg-surface-container border border-outline-variant flex items-center justify-between">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="w-7 h-7 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">AN</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface truncate">Atelier Noir</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant truncate">Owner · Active</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-[16px] text-on-surface-variant" aria-hidden="true">unfold_more</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 min-w-0 p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Top Page Header -->
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Bookings &amp; refunds</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Review upcoming appointments, completed sessions, and customer refund requests.</p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="inline-flex items-center gap-1.5 px-3 py-2 rounded bg-surface-container-low border border-outline-variant font-mono text-mono-sm text-on-surface-variant tabular-nums">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">date_range</span>
+              Feb 14 – Mar 15
+            </span>
+          </div>
+        </header>
+
+        <!-- 3-Column Summary KPIs -->
+        <section aria-label="Booking and refund summary" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Upcoming today</h2>
+              <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">On schedule</span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">14</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">$1,480 expected</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Completed (30d)</h2>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label text-label-sm tabular-nums">98.4%</span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">336</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-success">+$2,640 vs last month</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <h2 data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Total refunded</h2>
+              <span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm tabular-nums">6 cases</span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p id="refundTotalMetric" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">$415</p>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-error">1.6% of gross</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Filter & Table Container -->
+        <section class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="relative flex items-center w-full sm:w-72">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+              <input type="search" id="bookingsSearchInput" placeholder="Search client or booking ID..." aria-label="Search bookings" class="w-full pl-9 pr-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+            </div>
+
+            <div class="flex items-center gap-1 bg-surface-container p-1 rounded border border-outline-variant" role="tablist" aria-label="Filter by status">
+              <button type="button" data-status="all" class="status-tab px-3 py-1.5 rounded bg-surface-container-highest text-on-surface font-label text-label-sm">All</button>
+              <button type="button" data-status="Confirmed" class="status-tab px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Confirmed</button>
+              <button type="button" data-status="Completed" class="status-tab px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Completed</button>
+              <button type="button" data-status="Refunded" class="status-tab px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm">Refunds</button>
+            </div>
+          </div>
+
+          <div class="w-full bg-surface-container border border-outline-variant rounded overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-outline-variant bg-surface-container-high">
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant">Booking ID</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant">Client</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant">Service</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant">Time</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant">Status</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant text-right">Amount</th>
+                    <th scope="col" class="px-gutter-md py-3 font-label text-label-sm text-on-surface-variant text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="bookingsTableBody" class="divide-y divide-outline-variant">
+                  <tr data-status="Confirmed" class="hover:bg-surface-container-high transition-colors duration-state-change">
+                    <td class="px-gutter-md py-3.5 font-mono text-mono-sm text-on-surface-variant tabular-nums">#VL-4082</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">Maya Lin</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Balayage &amp; Gloss</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Today, 2:30 PM</td>
+                    <td class="px-gutter-md py-3.5 status-cell">
+                      <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Confirmed</span>
+                    </td>
+                    <td class="px-gutter-md py-3.5 text-right font-mono text-mono-md text-on-surface tabular-nums">$185.00</td>
+                    <td class="px-gutter-md py-3.5 text-right">
+                      <button type="button" class="refund-btn px-2.5 py-1 rounded bg-surface-container-highest text-on-surface border border-outline-variant font-label text-label-sm hover:bg-surface-bright">Issue refund</button>
+                    </td>
+                  </tr>
+
+                  <tr data-status="Completed" class="hover:bg-surface-container-high transition-colors duration-state-change">
+                    <td class="px-gutter-md py-3.5 font-mono text-mono-sm text-on-surface-variant tabular-nums">#VL-4081</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">Devon Brooks</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Beard Sculpt &amp; Hot Towel</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Today, 1:00 PM</td>
+                    <td class="px-gutter-md py-3.5 status-cell">
+                      <span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label text-label-sm">Completed</span>
+                    </td>
+                    <td class="px-gutter-md py-3.5 text-right font-mono text-mono-md text-on-surface tabular-nums">$55.00</td>
+                    <td class="px-gutter-md py-3.5 text-right">
+                      <button type="button" class="refund-btn px-2.5 py-1 rounded bg-surface-container-highest text-on-surface border border-outline-variant font-label text-label-sm hover:bg-surface-bright">Issue refund</button>
+                    </td>
+                  </tr>
+
+                  <tr data-status="Refunded" class="hover:bg-surface-container-high transition-colors duration-state-change">
+                    <td class="px-gutter-md py-3.5 font-mono text-mono-sm text-on-surface-variant tabular-nums">#VL-4079</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">Nora Vance</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Signature Haircut &amp; Finish</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Yesterday, 4:30 PM</td>
+                    <td class="px-gutter-md py-3.5 status-cell">
+                      <span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">Refunded</span>
+                    </td>
+                    <td class="px-gutter-md py-3.5 text-right font-mono text-mono-md text-error tabular-nums">-$85.00</td>
+                    <td class="px-gutter-md py-3.5 text-right font-label text-label-sm text-on-surface-variant">Settled</td>
+                  </tr>
+
+                  <tr data-status="Refunded" class="hover:bg-surface-container-high transition-colors duration-state-change">
+                    <td class="px-gutter-md py-3.5 font-mono text-mono-sm text-on-surface-variant tabular-nums">#VL-4074</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">Eliot Park</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Botanical Scalp Ritual</td>
+                    <td class="px-gutter-md py-3.5 font-body text-body-sm text-on-surface-variant">Mar 12, 11:00 AM</td>
+                    <td class="px-gutter-md py-3.5 status-cell">
+                      <span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">Refunded</span>
+                    </td>
+                    <td class="px-gutter-md py-3.5 text-right font-mono text-mono-md text-error tabular-nums">-$95.00</td>
+                    <td class="px-gutter-md py-3.5 text-right font-label text-label-sm text-on-surface-variant">Settled</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('bookingsSearchInput');
+      const tbody = document.getElementById('bookingsTableBody');
+      let activeStatus = 'all';
+
+      function filterRows() {
+        const q = searchInput.value.trim().toLowerCase();
+        tbody.querySelectorAll('tr').forEach(function (row) {
+          const stMatch = activeStatus === 'all' || row.getAttribute('data-status') === activeStatus;
+          const txtMatch = !q || row.textContent.toLowerCase().includes(q);
+          row.style.display = (stMatch && txtMatch) ? '' : 'none';
+        });
+      }
+
+      searchInput.addEventListener('input', filterRows);
+
+      document.querySelectorAll('.status-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeStatus = tab.getAttribute('data-status');
+          document.querySelectorAll('.status-tab').forEach(function (t) {
+            t.className = 'status-tab px-3 py-1.5 rounded text-on-surface-variant hover:text-on-surface font-label text-label-sm';
+          });
+          tab.className = 'status-tab px-3 py-1.5 rounded bg-surface-container-highest text-on-surface font-label text-label-sm';
+          filterRows();
+        });
+      });
+
+      tbody.addEventListener('click', function (e) {
+        const btn = e.target.closest('.refund-btn');
+        if (!btn) return;
+        const row = btn.closest('tr');
+        row.setAttribute('data-status', 'Refunded');
+        row.querySelector('.status-cell').innerHTML = '<span class="px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">Refunded</span>';
+        const priceCell = row.children[5];
+        if (!priceCell.textContent.startsWith('-')) {
+          priceCell.textContent = '-' + priceCell.textContent;
+          priceCell.className = 'px-gutter-md py-3.5 text-right font-mono text-mono-md text-error tabular-nums';
+        }
+        btn.replaceWith(document.createTextNode('Settled'));
+      });
+    })();
+  </script>
+
+
+</body></html>

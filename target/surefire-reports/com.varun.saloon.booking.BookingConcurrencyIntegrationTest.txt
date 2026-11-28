@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.varun.saloon.booking.BookingConcurrencyIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 22.38 s -- in com.varun.saloon.booking.BookingConcurrencyIntegrationTest

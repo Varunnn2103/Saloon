@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment — Atelier Noir — Vela Salon</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c4319e7ae6367b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C7C5D0',
+        'on-primary': '#3F4048',
+        'primary-container': '#46464F',
+        'on-primary-container': '#D0CFDA',
+        'secondary': '#9F9DA1',
+        'on-secondary': '#202023',
+        'secondary-container': '#3B3B3F',
+        'on-secondary-container': '#C1BEC3',
+        'tertiary': '#E4EBFF',
+        'on-tertiary': '#4B576F',
+        'tertiary-container': '#D1DDFA',
+        'on-tertiary-container': '#434F66',
+        'error': '#EC7C8A',
+        'on-error': '#490013',
+        'error-container': '#7F2737',
+        'on-error-container': '#FF97A3',
+        'background': '#0E0E0F',
+        'on-background': '#E8E4E8',
+        'surface': '#0E0E0F',
+        'surface-dim': '#0E0E0F',
+        'surface-bright': '#2C2C2F',
+        'surface-container-lowest': '#080809',
+        'surface-container-low': '#131314',
+        'surface-container': '#1A191B',
+        'surface-container-high': '#201F21',
+        'surface-container-highest': '#262528',
+        'on-surface': '#E8E4E8',
+        'surface-variant': '#262528',
+        'on-surface-variant': '#ACAAAD',
+        'outline': '#767578',
+        'outline-variant': '#2E2D30',
+        'inverse-surface': '#FCF8F9',
+        'inverse-on-surface': '#565556',
+        'inverse-primary': '#5E5E67',
+        'success': '#4AE176',
+        'on-success': '#003915',
+        'success-container': '#005321',
+        'on-success-container': '#6BFF8F',
+        'warning': '#FFB95F',
+        'on-warning': '#472A00',
+        'warning-container': '#653E00',
+        'on-warning-container': '#FFDDB8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Contextual Header -->
+    <header class="w-full border-b border-outline-variant bg-surface">
+      <div class="max-w-5xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between">
+        <a href="../salon-detail/SalonDetail.html" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Atelier Noir</span>
+        </a>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Step 2 of 2 · Time &amp; Confirmation</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-lg py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left 7 Cols: Date, Stylist & Time Slot Selection -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Select a time</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Atelier Noir · 142 Mercer St, SoHo</p>
+        </div>
+
+        <!-- Stylist Preference -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Specialist</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-stylist="Elena Vance" class="stylist-btn p-3 rounded bg-surface-container-highest border border-primary text-left flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-on-surface">Elena Vance</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Master Stylist</span>
+            </button>
+            <button type="button" data-stylist="Marcus Chen" class="stylist-btn p-3 rounded bg-surface-container-low border border-outline-variant hover:border-outline text-left flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-on-surface">Marcus Chen</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Color Director</span>
+            </button>
+            <button type="button" data-stylist="Any available" class="stylist-btn p-3 rounded bg-surface-container-low border border-outline-variant hover:border-outline text-left flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-on-surface">Any available</span>
+              <span class="font-body text-body-sm text-on-surface-variant">Earliest slot</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Date Strip -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Date</span>
+          <div class="grid grid-cols-4 gap-gutter-sm">
+            <button type="button" data-date="Today, Mar 15" class="date-btn py-2.5 px-3 rounded bg-primary text-on-primary font-label text-label-lg text-center">Today, Mar 15</button>
+            <button type="button" data-date="Mon, Mar 16" class="date-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-label text-label-lg text-center">Mon, Mar 16</button>
+            <button type="button" data-date="Tue, Mar 17" class="date-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-label text-label-lg text-center">Tue, Mar 17</button>
+            <button type="button" data-date="Wed, Mar 18" class="date-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-label text-label-lg text-center">Wed, Mar 18</button>
+          </div>
+        </div>
+
+        <!-- Time Slots -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Available slots</span>
+          <div class="grid grid-cols-3 sm:grid-cols-4 gap-gutter-sm">
+            <button type="button" data-time="11:00 AM" class="slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums">11:00 AM</button>
+            <button type="button" data-time="1:15 PM" class="slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums">1:15 PM</button>
+            <button type="button" data-time="2:30 PM" class="slot-btn py-2.5 px-3 rounded bg-primary text-on-primary font-mono text-mono-sm tabular-nums">2:30 PM</button>
+            <button type="button" data-time="3:45 PM" class="slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums">3:45 PM</button>
+            <button type="button" data-time="5:00 PM" class="slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums">5:00 PM</button>
+            <button type="button" data-time="6:15 PM" class="slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums">6:15 PM</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right 5 Cols: Order Summary & Confirmation -->
+      <aside class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div id="checkoutSummaryView" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-1 pb-gutter-sm border-b border-outline-variant">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Appointment summary</h2>
+            <span id="summaryDateTime" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Today, Mar 15 · 2:30 PM · Elena Vance</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Balayage &amp; Gloss</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">90 min</span>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">$185.00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Botanical Scalp Ritual</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">45 min</span>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">$95.00</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Total due at studio</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">135 min total</span>
+            </div>
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">$280.00</span>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Free cancellation or full refund up to 24 hours before your appointment.</p>
+
+          <button type="button" id="confirmBookingBtn" class="w-full px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Confirm booking</span>
+          </button>
+        </div>
+
+        <!-- Confirmed State (hidden initially) -->
+        <div id="confirmedView" class="hidden flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+            </div>
+            <div class="flex flex-col">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Booking confirmed</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Ref #VL-4089</span>
+            </div>
+          </div>
+          <p id="confirmedDetailsText" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Reserved at Atelier Noir for Today, Mar 15 at 2:30 PM with Elena Vance.</p>
+          <a href="../salon-discovery/SalonDiscovery.html" class="w-full text-center px-4 py-2.5 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-highest">Back to salons</a>
+        </div>
+      </aside>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let stylist = 'Elena Vance';
+      let dateStr = 'Today, Mar 15';
+      let timeStr = '2:30 PM';
+
+      const summaryEl = document.getElementById('summaryDateTime');
+      const confirmBtn = document.getElementById('confirmBookingBtn');
+      const checkoutView = document.getElementById('checkoutSummaryView');
+      const confirmedView = document.getElementById('confirmedView');
+      const confirmedText = document.getElementById('confirmedDetailsText');
+
+      function updateSummary() {
+        summaryEl.textContent = dateStr + ' · ' + timeStr + ' · ' + stylist;
+      }
+
+      document.querySelectorAll('.stylist-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          stylist = btn.getAttribute('data-stylist');
+          document.querySelectorAll('.stylist-btn').forEach(function (b) {
+            b.className = 'stylist-btn p-3 rounded bg-surface-container-low border border-outline-variant hover:border-outline text-left flex flex-col gap-0.5';
+          });
+          btn.className = 'stylist-btn p-3 rounded bg-surface-container-highest border border-primary text-left flex flex-col gap-0.5';
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.date-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          dateStr = btn.getAttribute('data-date');
+          document.querySelectorAll('.date-btn').forEach(function (b) {
+            b.className = 'date-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-label text-label-lg text-center';
+          });
+          btn.className = 'date-btn py-2.5 px-3 rounded bg-primary text-on-primary font-label text-label-lg text-center';
+          updateSummary();
+        });
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          timeStr = btn.getAttribute('data-time');
+          document.querySelectorAll('.slot-btn').forEach(function (b) {
+            b.className = 'slot-btn py-2.5 px-3 rounded bg-surface-container-low text-on-surface border border-outline-variant hover:border-outline font-mono text-mono-sm tabular-nums';
+          });
+          btn.className = 'slot-btn py-2.5 px-3 rounded bg-primary text-on-primary font-mono text-mono-sm tabular-nums';
+          updateSummary();
+        });
+      });
+
+      confirmBtn.addEventListener('click', function () {
+        checkoutView.classList.add('hidden');
+        confirmedView.classList.remove('hidden');
+        confirmedView.classList.add('flex');
+        confirmedText.textContent = 'Reserved at Atelier Noir for ' + dateStr + ' at ' + timeStr + ' with ' + stylist + '.';
+      });
+    })();
+  </script>
+
+
+</body></html>

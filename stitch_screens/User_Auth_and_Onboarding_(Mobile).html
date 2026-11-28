@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in &amp; Onboarding — Vela Salon (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c4319e7ae6367b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C7C5D0',
+        'on-primary': '#3F4048',
+        'primary-container': '#46464F',
+        'on-primary-container': '#D0CFDA',
+        'secondary': '#9F9DA1',
+        'on-secondary': '#202023',
+        'secondary-container': '#3B3B3F',
+        'on-secondary-container': '#C1BEC3',
+        'tertiary': '#E4EBFF',
+        'on-tertiary': '#4B576F',
+        'tertiary-container': '#D1DDFA',
+        'on-tertiary-container': '#434F66',
+        'error': '#EC7C8A',
+        'on-error': '#490013',
+        'error-container': '#7F2737',
+        'on-error-container': '#FF97A3',
+        'background': '#0E0E0F',
+        'on-background': '#E8E4E8',
+        'surface': '#0E0E0F',
+        'surface-dim': '#0E0E0F',
+        'surface-bright': '#2C2C2F',
+        'surface-container-lowest': '#080809',
+        'surface-container-low': '#131314',
+        'surface-container': '#1A191B',
+        'surface-container-high': '#201F21',
+        'surface-container-highest': '#262528',
+        'on-surface': '#E8E4E8',
+        'surface-variant': '#262528',
+        'on-surface-variant': '#ACAAAD',
+        'outline': '#767578',
+        'outline-variant': '#2E2D30',
+        'inverse-surface': '#FCF8F9',
+        'inverse-on-surface': '#565556',
+        'inverse-primary': '#5E5E67',
+        'success': '#4AE176',
+        'on-success': '#003915',
+        'success-container': '#005321',
+        'on-success-container': '#6BFF8F',
+        'warning': '#FFB95F',
+        'on-warning': '#472A00',
+        'warning-container': '#653E00',
+        'on-warning-container': '#FFDDB8',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['24px', { lineHeight: '32px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-screen flex flex-col justify-between bg-surface p-gutter-md">
+
+    <!-- Top Brand Header -->
+    <header class="flex items-center justify-between pt-2 pb-4">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-7 h-7 rounded bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_cut</span>
+        </div>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tracking-tight">Vela Salon</span>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Hair · Spa · Grooming</span>
+    </header>
+
+    <!-- Main Auth Content -->
+    <main class="flex-1 flex flex-col justify-center gap-gutter-lg py-gutter-md">
+      <div class="flex flex-col gap-1">
+        <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-on-surface">Welcome to Vela</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Book nearby salons or sign in to manage your studio.</p>
+      </div>
+
+      <!-- Auth Card -->
+      <section class="bg-surface-container-low border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+
+        <!-- Role Switcher -->
+        <div class="grid grid-cols-2 gap-1 p-1 rounded bg-surface-container border border-outline-variant" role="tablist" aria-label="Select account type">
+          <button type="button" id="mRoleCustomerBtn" role="tab" aria-selected="true" class="px-2.5 py-2 rounded bg-surface-container-highest text-on-surface font-label text-label-sm flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person</span>
+            <span>Customer</span>
+          </button>
+          <button type="button" id="mRoleOwnerBtn" role="tab" aria-selected="false" class="px-2.5 py-2 rounded text-on-surface-variant font-label text-label-sm flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">storefront</span>
+            <span>Salon Owner</span>
+          </button>
+        </div>
+
+        <!-- Mode Tabs -->
+        <div class="flex items-center gap-gutter-md border-b border-outline-variant pb-2.5">
+          <button type="button" id="mModeSignInBtn" class="font-title text-title-md text-on-surface border-b-2 border-primary pb-2.5 -mb-3">Sign in</button>
+          <button type="button" id="mModeSignUpBtn" class="font-title text-title-md text-on-surface-variant pb-2.5 -mb-3">Create account</button>
+        </div>
+
+        <!-- Form -->
+        <form class="flex flex-col gap-gutter-md">
+          <label id="mSignUpNameRow" class="hidden flex-col gap-1.5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Full name</span>
+            <input type="text" placeholder="Maya Lin" class="w-full px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+          </label>
+
+          <label id="mOwnerStudioRow" class="hidden flex-col gap-1.5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Salon studio name</span>
+            <input type="text" placeholder="Atelier Noir" class="w-full px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email address</span>
+            <input type="email" required placeholder="you@studio.com" autocomplete="email" class="w-full px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Password</span>
+              <a href="#forgot" id="mForgotLink" class="font-label text-label-sm text-on-surface-variant">Forgot password?</a>
+            </div>
+            <div class="relative flex items-center">
+              <input type="password" id="mPasswordInput" required placeholder="••••••••" autocomplete="current-password" class="w-full pl-3 pr-10 py-2 rounded bg-surface-container border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary">
+              <button type="button" id="mTogglePasswordBtn" aria-label="Toggle password visibility" class="absolute right-2.5 text-on-surface-variant flex items-center justify-center">
+                <span id="mTogglePasswordIcon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <button type="submit" class="w-full px-4 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-tertiary transition-colors duration-state-change">
+            <span id="mSubmitBtnText" data-design-text-token="label-lg">Sign in as customer</span>
+          </button>
+        </form>
+
+        <!-- Social Divider -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="flex-1 h-px bg-outline-variant"></div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">or continue with</span>
+          <div class="flex-1 h-px bg-outline-variant"></div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">passkey</span>
+            <span>Google</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">phone_iphone</span>
+            <span>Apple</span>
+          </button>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="pt-4 text-center">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Curated studios · Transparent pricing</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      let role = 'customer';
+      let mode = 'signin';
+
+      const roleCustomerBtn = document.getElementById('mRoleCustomerBtn');
+      const roleOwnerBtn = document.getElementById('mRoleOwnerBtn');
+      const modeSignInBtn = document.getElementById('mModeSignInBtn');
+      const modeSignUpBtn = document.getElementById('mModeSignUpBtn');
+      const signUpNameRow = document.getElementById('mSignUpNameRow');
+      const ownerStudioRow = document.getElementById('mOwnerStudioRow');
+      const submitBtnText = document.getElementById('mSubmitBtnText');
+      const forgotLink = document.getElementById('mForgotLink');
+      const passwordInput = document.getElementById('mPasswordInput');
+      const togglePasswordBtn = document.getElementById('mTogglePasswordBtn');
+      const togglePasswordIcon = document.getElementById('mTogglePasswordIcon');
+
+      function syncUI() {
+        if (role === 'customer') {
+          roleCustomerBtn.className = 'px-2.5 py-2 rounded bg-surface-container-highest text-on-surface font-label text-label-sm flex items-center justify-center gap-1.5';
+          roleOwnerBtn.className = 'px-2.5 py-2 rounded text-on-surface-variant font-label text-label-sm flex items-center justify-center gap-1.5';
+        } else {
+          roleOwnerBtn.className = 'px-2.5 py-2 rounded bg-surface-container-highest text-on-surface font-label text-label-sm flex items-center justify-center gap-1.5';
+          roleCustomerBtn.className = 'px-2.5 py-2 rounded text-on-surface-variant font-label text-label-sm flex items-center justify-center gap-1.5';
+        }
+
+        if (mode === 'signin') {
+          modeSignInBtn.className = 'font-title text-title-md text-on-surface border-b-2 border-primary pb-2.5 -mb-3';
+          modeSignUpBtn.className = 'font-title text-title-md text-on-surface-variant pb-2.5 -mb-3';
+          signUpNameRow.classList.add('hidden');
+          ownerStudioRow.classList.add('hidden');
+          forgotLink.classList.remove('hidden');
+          submitBtnText.textContent = role === 'customer' ? 'Sign in as customer' : 'Sign in as owner';
+        } else {
+          modeSignUpBtn.className = 'font-title text-title-md text-on-surface border-b-2 border-primary pb-2.5 -mb-3';
+          modeSignInBtn.className = 'font-title text-title-md text-on-surface-variant pb-2.5 -mb-3';
+          signUpNameRow.classList.remove('hidden');
+          signUpNameRow.classList.add('flex');
+          if (role === 'owner') {
+            ownerStudioRow.classList.remove('hidden');
+            ownerStudioRow.classList.add('flex');
+          } else {
+            ownerStudioRow.classList.add('hidden');
+          }
+          forgotLink.classList.add('hidden');
+          submitBtnText.textContent = role === 'customer' ? 'Create customer account' : 'Create owner account';
+        }
+      }
+
+      roleCustomerBtn.addEventListener('click', function () { role = 'customer'; syncUI(); });
+      roleOwnerBtn.addEventListener('click', function () { role = 'owner'; syncUI(); });
+      modeSignInBtn.addEventListener('click', function () { mode = 'signin'; syncUI(); });
+      modeSignUpBtn.addEventListener('click', function () { mode = 'signup'; syncUI(); });
+
+      togglePasswordBtn.addEventListener('click', function () {
+        const isPass = passwordInput.type === 'password';
+        passwordInput.type = isPass ? 'text' : 'password';
+        togglePasswordIcon.textContent = isPass ? 'visibility_off' : 'visibility';
+      });
+    })();
+  </script>
+
+
+</body></html>
