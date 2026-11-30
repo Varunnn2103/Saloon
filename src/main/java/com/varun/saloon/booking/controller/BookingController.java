@@ -197,10 +197,7 @@ public class BookingController {
         if (page < 0 || size < 1) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Page must be non-negative and size must be positive");
         }
-        boolean admin = authentication.getAuthorities().stream()
-                .anyMatch(authority -> authority.getAuthority().equals("ROLE_ADMIN"));
-        List<Long> saloonIds = (admin ? saloonService.getAllSaloons()
-                : saloonService.getSaloonByOwnerId(Long.valueOf(authentication.getName())))
+        List<Long> saloonIds = saloonService.getSaloonByOwnerId(Long.valueOf(authentication.getName()))
                 .stream().map(Saloon::getId).toList();
         if (saloonIds.isEmpty()) {
             return ResponseEntity.ok(Page.empty());
