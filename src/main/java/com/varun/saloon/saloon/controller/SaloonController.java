@@ -61,12 +61,7 @@ public class SaloonController {
     @GetMapping("/mine")
     public ResponseEntity<List<SaloonDTO>> getMine(Authentication authentication) {
         Long userId = Long.valueOf(authentication.getName());
-        List<Saloon> saloons;
-        if (isAdmin(authentication)) {
-            saloons = saloonService.getAllSaloons();
-        } else {
-            saloons = saloonService.getActiveSaloonsByOwnerId(userId);
-        }
+        List<Saloon> saloons = saloonService.getActiveSaloonsByOwnerId(userId);
         return ResponseEntity.ok(saloons.stream().map(SaloonMapper::mapToDTO).toList());
     }
 
