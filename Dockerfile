@@ -1,14 +1,27 @@
-# ─── Spring Boot Backend Dockerfile ─────────────────────────────────────────
+# ─── Multi-Stage Spring Boot Backend Dockerfile ─────────────────────────────
+# Stage 1: Build JAR using Maven
+FROM eclipse-temurin:21-jdk-alpine AS builder
+WORKDIR /build
+
+COPY mvnw .
+COPY .mvn .mvn
+COPY pom.xml .
+
+RUN chmod +x mvnw && ./mvnw dependency:go-offline -B || true
+
+COPY src src
+
+RUN ./mvnw clean package -DskipTests -B
+
+# Stage 2: Runtime image
 FROM eclipse-temurin:21-jre-alpine AS runner
 WORKDIR /app
 
-# Add non-root user and pre-create uploads directory with proper ownership
 RUN addgroup -S saloon && adduser -S saloon -G saloon \
     && mkdir -p /app/uploads \
     && chown -R saloon:saloon /app
 
-# Copy built JAR from target directory
-COPY --chown=saloon:saloon target/saloon-booking-platform-1.0.0-SNAPSHOT.jar app.jar
+COPY --from=builder --chown=saloon:saloon /build/target/saloon-booking-platform-1.0.0-SNAPSHOT.jar app.jar
 
 USER saloon
 
