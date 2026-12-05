@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.varun.saloon.upload.ValidImageSourceValidatorTest
 -------------------------------------------------------------------------------
-Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.varun.saloon.upload.ValidImageSourceValidatorTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.varun.saloon.upload.ValidImageSourceValidatorTest

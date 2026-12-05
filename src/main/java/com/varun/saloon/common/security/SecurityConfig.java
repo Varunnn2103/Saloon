@@ -30,7 +30,7 @@ public class SecurityConfig {
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
-                        .requestMatchers("/", "/error").permitAll()
+                        .requestMatchers("/", "/health", "/error").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/signup", "/api/auth/signup-owner", "/api/auth/login", "/api/users").permitAll()
                         .requestMatchers(HttpMethod.POST, "/api/payments/webhooks/stripe").permitAll()
                         .requestMatchers("/api/admin/**").hasRole("ADMIN")

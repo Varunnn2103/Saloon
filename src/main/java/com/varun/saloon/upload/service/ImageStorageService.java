@@ -1,5 +1,6 @@
 package com.varun.saloon.upload.service;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.Resource;
 import org.springframework.core.io.UrlResource;
@@ -29,9 +30,19 @@ public class ImageStorageService {
             Pattern.compile("^[a-zA-Z0-9_-]+\\.(jpg|jpeg|png|webp|gif)$");
 
     private final Path rootLocation;
+    private final CloudinaryUploadService cloudinaryUploadService;
 
-    public ImageStorageService(@Value("${app.upload.dir:uploads}") String uploadDir) {
+    public ImageStorageService(String uploadDir) {
+        this(uploadDir, null);
+    }
+
+    @Autowired
+    public ImageStorageService(
+            @Value("${app.upload.dir:uploads}") String uploadDir,
+            CloudinaryUploadService cloudinaryUploadService
+    ) {
         this.rootLocation = Path.of(uploadDir).toAbsolutePath().normalize();
+        this.cloudinaryUploadService = cloudinaryUploadService;
         try {
             Files.createDirectories(this.rootLocation);
         } catch (IOException ex) {
@@ -39,6 +50,12 @@ public class ImageStorageService {
         }
     }
 
+    /**
+     * Validates an uploaded image and stores it on Cloudinary when configured,
+     * falling back to local disk storage for local development and tests.
+     *
+     * @return the public URL path or remote HTTPS URL for the stored image
+     */
     public String store(MultipartFile file) {
         if (file == null || file.isEmpty()) {
             throw new IllegalArgumentException("Image file must not be empty");
@@ -76,6 +93,11 @@ public class ImageStorageService {
         }
 
         String filename = UUID.randomUUID() + "." + format.extension();
+
+        if (cloudinaryUploadService != null && cloudinaryUploadService.isConfigured()) {
+            return cloudinaryUploadService.upload(bytes, filename, mediaTypeForFilename(filename).toString());
+        }
+
         Path destination = rootLocation.resolve(filename).normalize();
         if (!destination.startsWith(rootLocation)) {
             throw new IllegalArgumentException("Invalid storage path");
@@ -88,7 +110,7 @@ public class ImageStorageService {
             throw new IllegalStateException("Failed to store uploaded image", ex);
         }
 
-        return filename;
+        return "/api/uploads/" + filename;
     }
 
     public StoredImage load(String filename) {

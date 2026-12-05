@@ -22,9 +22,9 @@ public class ImageUploadController {
 
     @PostMapping(value = "/images", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public ResponseEntity<Map<String, String>> uploadImage(@RequestParam("file") MultipartFile file) {
-        String filename = imageStorageService.store(file);
+        String url = imageStorageService.store(file);
         return ResponseEntity.status(HttpStatus.CREATED)
-                .body(Map.of("url", "/api/uploads/" + filename));
+                .body(Map.of("url", url));
     }
 
     @GetMapping("/{filename}")

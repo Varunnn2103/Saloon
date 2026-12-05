@@ -50,6 +50,7 @@ C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\saloon\service\SaloonServiceImpl.java
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\SaloonBookingApplication.java
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\upload\controller\ImageUploadController.java
+C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\upload\service\CloudinaryUploadService.java
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\upload\service\ImageStorageService.java
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\upload\validation\ValidImageSource.java
 C:\Users\Administrator\Downloads\saloon project\saloon project\src\main\java\com\varun\saloon\upload\validation\ValidImageSourceValidator.java

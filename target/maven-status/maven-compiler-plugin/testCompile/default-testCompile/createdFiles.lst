@@ -17,3 +17,4 @@ com\varun\saloon\offering\ServiceOfferingControllerIntegrationTest.class
 com\varun\saloon\user\UserProfileUpdateTest.class
 com\varun\saloon\upload\ImageUploadIntegrationTest$3.class
 com\varun\saloon\upload\ValidImageSourceValidatorTest.class
+com\varun\saloon\upload\service\CloudinaryUploadServiceTest.class

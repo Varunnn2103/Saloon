@@ -544,4 +544,11 @@ class ImageUploadIntegrationTest extends BaseIntegrationTest {
                     .andExpect(status().isBadRequest());
         }
     }
+
+    @Test
+    void healthEndpointIsPublicAndLightweight() throws Exception {
+        mockMvc.perform(get("/health"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.status").value("ok"));
+    }
 }

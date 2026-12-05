@@ -6,6 +6,7 @@ com\varun\saloon\payment\model\PaymentOrderStatus.class
 com\varun\saloon\booking\model\SaloonReport.class
 com\varun\saloon\booking\service\BookingServiceImpl.class
 com\varun\saloon\saloon\controller\SaloonController.class
+com\varun\saloon\upload\service\CloudinaryUploadService.class
 com\varun\saloon\upload\service\ImageStorageService.class
 com\varun\saloon\booking\dto\BookingDTO.class
 com\varun\saloon\booking\repository\BookingRepository.class
@@ -55,6 +56,7 @@ com\varun\saloon\saloon\dto\SaloonDTO.class
 com\varun\saloon\saloon\service\SaloonService.class
 com\varun\saloon\upload\controller\ImageUploadController.class
 com\varun\saloon\user\service\AuthService.class
+com\varun\saloon\upload\service\CloudinaryUploadService$Credentials.class
 com\varun\saloon\user\repository\UserRepository.class
 com\varun\saloon\booking\model\BookingStatus.class
 com\varun\saloon\user\service\UserServiceImpl.class
